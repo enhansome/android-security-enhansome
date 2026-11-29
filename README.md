@@ -32,39 +32,40 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 8. [Koodous](https://koodous.com) - Performs static/dynamic malware analysis over a vast repository of Android samples and checks them against public and private Yara rules.
 9. [Immuniweb](https://www.immuniweb.com/mobile/). Does an "OWASP Mobile Top 10 Test", "Mobile App Privacy Check", and an application permissions test. The free tier is 4 tests per day, including a report after registration
 10. [ANY.RUN](https://app.any.run/) - An interactive cloud-based malware analysis platform with support for Android application analysis. Limited free plan available.
-11. ~~[BitBaan](https://malab.bitbaan.com/)~~
-12. ~~[AVC UnDroid](http://undroid.av-comparatives.info/)~~
-13. ~~[AMAaaS](https://amaaas.com) - Free Android Malware Analysis Service. A bare-metal service that features static and dynamic analysis for Android applications. A product of [MalwarePot](https://malwarepot.com/index.php/AMAaaS)~~.
-14. ~~[AppCritique](https://appcritique.boozallen.com) - Upload your Android APKs and receive comprehensive free security assessments~~
-15. ~~[NVISO ApkScan](https://apkscan.nviso.be/) - sunsetting on Oct 31, 2019~~
-16. ~~[Mobile Malware Sandbox](http://www.mobilemalware.com.br/analysis/index_en.php)~~
-17. ~~[IBM Security AppScan Mobile Analyzer](https://appscan.bluemix.net/mobileAnalyzer) - not free~~
-18. ~~[Visual Threat](https://www.visualthreat.com/) - no longer an Android app analyzer~~
-19. ~~[Tracedroid](http://tracedroid.few.vu.nl/)~~
-20. ~~[habo](https://habo.qq.com/) - 10/day~~
-21. ~~[CopperDroid](http://copperdroid.isg.rhul.ac.uk/copperdroid/)~~
-22. ~~[SandDroid](http://sanddroid.xjtu.edu.cn/)~~
-23. ~~[Stowaway](http://www.android-permissions.org/)~~
-24. ~~[Anubis](http://anubis.iseclab.org/)~~
-25. ~~[Mobile app insight](http://www.mobile-app-insight.org)~~
-26. ~~[Mobile-Sandbox](http://mobile-sandbox.com)~~
-27. ~~[Ijiami](http://safe.ijiami.cn/)~~
-28. ~~[Comdroid](http://www.comdroid.org/)~~
-29. ~~[Android Sandbox](http://www.androidsandbox.net/)~~
-30. ~~[Foresafe](http://www.foresafe.com/scan)~~
-31. ~~[Dexter](https://dexter.dexlabs.org/)~~
-32. ~~[MobiSec Eacus](http://www.mobiseclab.org/eacus.jsp)~~
-33. ~~[Fireeye](https://fireeye.ijinshan.com/)- max 60MB 15/day~~
-34. ~~[approver](https://approver.talos-sec.com/) - Approver  is a fully automated security analysis and risk assessment platform for Android and iOS apps. Not free.~~
-35. ~~[Fraunhofer App-ray](http://app-ray.co/) - expired domain~~
-36. ~~[AndroTotal](http://andrototal.org/) - dead~~
+11. [Privara Unmask](https://tajapps.com/unmask/) - Online Android malware sandbox that detonates APKs on a sandboxed Android 17 phone and recovers the C2 server, with STIX/CSV/PDF reports, an API and an MCP connector. Not free (pay per result, free trial).
+12. ~~[BitBaan](https://malab.bitbaan.com/)~~
+13. ~~[AVC UnDroid](http://undroid.av-comparatives.info/)~~
+14. ~~[AMAaaS](https://amaaas.com) - Free Android Malware Analysis Service. A bare-metal service that features static and dynamic analysis for Android applications. A product of [MalwarePot](https://malwarepot.com/index.php/AMAaaS)~~.
+15. ~~[AppCritique](https://appcritique.boozallen.com) - Upload your Android APKs and receive comprehensive free security assessments~~
+16. ~~[NVISO ApkScan](https://apkscan.nviso.be/) - sunsetting on Oct 31, 2019~~
+17. ~~[Mobile Malware Sandbox](http://www.mobilemalware.com.br/analysis/index_en.php)~~
+18. ~~[IBM Security AppScan Mobile Analyzer](https://appscan.bluemix.net/mobileAnalyzer) - not free~~
+19. ~~[Visual Threat](https://www.visualthreat.com/) - no longer an Android app analyzer~~
+20. ~~[Tracedroid](http://tracedroid.few.vu.nl/)~~
+21. ~~[habo](https://habo.qq.com/) - 10/day~~
+22. ~~[CopperDroid](http://copperdroid.isg.rhul.ac.uk/copperdroid/)~~
+23. ~~[SandDroid](http://sanddroid.xjtu.edu.cn/)~~
+24. ~~[Stowaway](http://www.android-permissions.org/)~~
+25. ~~[Anubis](http://anubis.iseclab.org/)~~
+26. ~~[Mobile app insight](http://www.mobile-app-insight.org)~~
+27. ~~[Mobile-Sandbox](http://mobile-sandbox.com)~~
+28. ~~[Ijiami](http://safe.ijiami.cn/)~~
+29. ~~[Comdroid](http://www.comdroid.org/)~~
+30. ~~[Android Sandbox](http://www.androidsandbox.net/)~~
+31. ~~[Foresafe](http://www.foresafe.com/scan)~~
+32. ~~[Dexter](https://dexter.dexlabs.org/)~~
+33. ~~[MobiSec Eacus](http://www.mobiseclab.org/eacus.jsp)~~
+34. ~~[Fireeye](https://fireeye.ijinshan.com/)- max 60MB 15/day~~
+35. ~~[approver](https://approver.talos-sec.com/) - Approver  is a fully automated security analysis and risk assessment platform for Android and iOS apps. Not free.~~
+36. ~~[Fraunhofer App-ray](http://app-ray.co/) - expired domain~~
+37. ~~[AndroTotal](http://andrototal.org/) - dead~~
 
 ### Static Analysis Tools
 
-1. [REA](https://github.com/morluto/rea) ⭐ 481,528 | 🐛 1,095 | 🌐 TypeScript | 📅 2026-11-28 - Local CLI and MCP server for inspecting APK manifests, decompiled methods, and references with headless JADX.
+1. [REA](https://github.com/morluto/rea) ⭐ 482,619 | 🐛 1,119 | 🌐 TypeScript | 📅 2026-11-29 - Local CLI and MCP server for inspecting APK manifests, decompiled methods, and references with headless JADX.
 2. [ClassyShark](https://github.com/google/android-classyshark) ⚠️ Archived - A Standalone binary inspection tool that can browse any Android executable and show important info.
-3. [Detekt](https://github.com/detekt/detekt) ⭐ 7,126 | 🐛 168 | 🌐 Kotlin | 📅 2026-11-28 - Static code analysis for Kotlin
-4. [APKLeaks](https://github.com/dwisiswant0/apkleaks) ⭐ 6,406 | 🐛 29 | 🌐 Python | 📅 2025-08-20 - Scanning APK file for URIs, endpoints & secrets.
+3. [Detekt](https://github.com/detekt/detekt) ⭐ 7,125 | 🐛 168 | 🌐 Kotlin | 📅 2026-11-28 - Static code analysis for Kotlin
+4. [APKLeaks](https://github.com/dwisiswant0/apkleaks) ⭐ 6,408 | 🐛 29 | 🌐 Python | 📅 2025-08-20 - Scanning APK file for URIs, endpoints & secrets.
 5. [Quark-Engine](https://github.com/quark-engine/quark-engine) ⭐ 1,750 | 🐛 80 | 🌐 Python | 📅 2026-11-26 - An Obfuscation-Neglect Android Malware Scoring System
 6. [ApkAnalyser](https://github.com/sonyxperiadev/ApkAnalyser) ⚠️ Archived
 7. [StaCoAn](https://github.com/vincentcox/StaCoAn) ⭐ 870 | 🐛 11 | 🌐 JavaScript | 📅 2021-04-27 - Cross-platform tool that aids developers, bug-bounty hunters, and ethical hackers in performing static code analysis on mobile applications. This tool was created with a big focus on usability and graphical guidance in the user interface.
@@ -103,10 +104,10 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 
 ### Dynamic Analysis Tools
 
-1. [Mobile-Security-Framework MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,371 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - Mobile Security Framework is an intelligent, all-in-one open-source mobile application (Android/iOS) automated pen-testing framework capable of performing static, dynamic analysis, and web API testing.
-2. [Drozer](https://github.com/mwrlabs/drozer) ⭐ 4,657 | 🐛 9 | 🌐 Python | 📅 2026-04-08
+1. [Mobile-Security-Framework MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) ⭐ 22,380 | 🐛 7 | 🌐 Python | 📅 2026-11-25 - Mobile Security Framework is an intelligent, all-in-one open-source mobile application (Android/iOS) automated pen-testing framework capable of performing static, dynamic analysis, and web API testing.
+2. [Drozer](https://github.com/mwrlabs/drozer) ⭐ 4,658 | 🐛 9 | 🌐 Python | 📅 2026-04-08
 3. [Runtime Mobile Security (RMS)](https://github.com/m0bilesecurity/RMS-Runtime-Mobile-Security) ⭐ 3,154 | 🐛 12 | 🌐 JavaScript | 📅 2026-10-12 - is a powerful web interface that helps you to manipulate Android and iOS Apps at Runtime
-4. [Inspeckage](https://github.com/ac-pm/Inspeckage) ⭐ 2,987 | 🐛 56 | 🌐 Java | 📅 2020-09-22 - Android Package Inspector - dynamic analysis with API hooks, start unexported activities, and more. (Xposed Module)
+4. [Inspeckage](https://github.com/ac-pm/Inspeckage) ⭐ 2,986 | 🐛 56 | 🌐 Java | 📅 2020-09-22 - Android Package Inspector - dynamic analysis with API hooks, start unexported activities, and more. (Xposed Module)
 5. [Brida](https://github.com/federicodotta/Brida) ⭐ 1,904 | 🐛 12 | 🌐 Java | 📅 2025-10-30 - Burp Suite extension that, working as a bridge between Burp and Frida, lets you use and manipulate the applications' own methods while tampering with the traffic exchanged between the applications and their back-end services/servers.
 6. [Andriller](https://github.com/den4uk/andriller) ⭐ 1,631 | 🐛 13 | 🌐 Python | 📅 2022-06-27 - a software utility with a collection of forensic tools for smartphones. It performs read-only, forensically sound, non-destructive acquisition from Android devices.
 7. [House](https://github.com/nccgroup/house) ⭐ 1,470 | 🐛 16 | 🌐 JavaScript | 📅 2021-06-03- House: A runtime mobile application analysis toolkit with a Web GUI, powered by Frida, written in Python.
@@ -119,13 +120,13 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 14. [friTap](https://github.com/fkie-cad/friTap) ⭐ 578 | 🐛 5 | 🌐 Python | 📅 2026-11-26- Intercept SSL/TLS connections with Frida; Allows TLS key extraction and decryption of TLS payload as PCAP on Android in real-time.
 15. [Android Hooker](https://github.com/AndroidHooker/hooker) ⚠️ Archived - Dynamic Java code instrumentation (requires the Substrate Framework)
 16. [AndroPyTool](https://github.com/alexMyG/AndroPyTool) ⭐ 383 | 🐛 25 | 🌐 Python | 📅 2022-12-07 - a tool for extracting static and dynamic features from Android APKs. It combines different well-known Android app analysis tools such as DroidBox, FlowDroid, Strace, AndroGuard, and VirusTotal analysis.
-17. [Android Malware Sandbox](https://github.com/Areizen/Android-Malware-Sandbox) ⭐ 310 | 🐛 7 | 🌐 JavaScript | 📅 2025-02-06
+17. [Android Malware Sandbox](https://github.com/Areizen/Android-Malware-Sandbox) ⭐ 309 | 🐛 7 | 🌐 JavaScript | 📅 2025-02-06
 18. [Android Linux Kernel modules](https://github.com/strazzere/android-lkms) ⭐ 226 | 🐛 0 | 🌐 C | 📅 2014-09-11
 19. [ProbeDroid](https://github.com/ZSShen/ProbeDroid) ⭐ 203 | 🐛 3 | 🌐 C++ | 📅 2018-12-16 - Dynamic Java code instrumentation
 20. [HacknDroid](https://github.com/RaffaDNDM/HacknDroid) ⭐ 190 | 🐛 0 | 🌐 Python | 📅 2025-12-07 - A tool designed to automate various Mobile Application Penetration Testing (MAPT) tasks and facilitate interaction with Android devices.
 21. [Android\_application\_analyzer](https://github.com/NotSoSecure/android_application_analyzer) ⭐ 177 | 🐛 3 | 🌐 Python | 📅 2026-05-29 - The tool is used to analyze the content of the Android application in local storage.
 22. [FlutterTap](https://github.com/script-or-script/FlutterTap) ⭐ 132 | 🐛 1 | 🌐 C++ | 📅 2026-08-07 - Zygisk module that bypasses BoringSSL certificate verification inside `libflutter.so` and redirects the traffic of selected Flutter apps to a proxy. Persistent across reboots, so it needs no Frida session, no cable, and no listening port.
-23. [Lab-RATS-v1.6](https://github.com/K4N3CO/Lab-RATS-v1.6) ⭐ 127 | 🐛 0 | 🌐 Java | 📅 2026-11-28 - A lightweight Java-based Android Remote Administration Tool featuring a modern web interface for remote device interaction and administrative testing.
+23. [Lab-RATS-v1.6](https://github.com/K4N3CO/Lab-RATS-v1.6) ⭐ 132 | 🐛 0 | 🌐 Java | 📅 2026-11-29 - A lightweight Java-based Android Remote Administration Tool featuring a modern web interface for remote device interaction and administrative testing.
 24. [Vezir Project](https://github.com/oguzhantopgul/Vezir-Project) ⭐ 120 | 🐛 3 | 📅 2016-04-25 - Virtual Machine for Mobile Application Pentesting and Mobile Malware Analysis
 25. [Mira](https://github.com/vwww-droid/Mira) ⭐ 110 | 🐛 5 | 🌐 Python | 📅 2026-11-23 - Runtime protection analysis platform for third-party Android and iOS apps, enabling AI to use host-app-side shell, Java, Native, and Frida capabilities for environment risk detection and hardening validation.
 26. [MPT](https://github.com/ByteSnipers/mobile-pentest-toolkit) ⭐ 105 | 🐛 0 | 🌐 Python | 📅 2026-05-15 - MPT (Mobile Pentest Toolkit) is a must-have solution for your Android penetration testing workflows. This tool allows you to automate security tasks.
@@ -155,19 +156,19 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 
 ### Reverse Engineering
 
-1. [Jadx](https://github.com/skylot/jadx) ⭐ 52,072 | 🐛 473 | 🌐 Java | 📅 2026-11-25
-2. [Apktool](https://github.com/iBotPeaches/Apktool) ⭐ 27,400 | 🐛 78 | 🌐 Java | 📅 2026-11-23 – really useful for compilation/decompilation (uses smali)
-3. [Radare2](https://github.com/radare/radare2) ⭐ 25,524 | 🐛 798 | 🌐 C | 📅 2026-11-28
-4. [MVT (Mobile Verification Toolkit)](https://github.com/mvt-project/mvt) ⭐ 16,232 | 🐛 62 | 🌐 Python | 📅 2026-11-25 - a collection of utilities to simplify and automate the process of gathering forensic traces helpful to identify a potential compromise of Android and iOS devices
-5. [Bytecode viewer](https://github.com/Konloch/bytecode-viewer) ⭐ 15,729 | 🐛 103 | 🌐 Java | 📅 2026-10-30
-6. [JD-GUI](https://github.com/java-decompiler/jd-gui) ⭐ 15,235 | 🐛 248 | 🌐 Java | 📅 2024-07-08 - Java decompiler
+1. [Jadx](https://github.com/skylot/jadx) ⭐ 52,091 | 🐛 474 | 🌐 Java | 📅 2026-11-25
+2. [Apktool](https://github.com/iBotPeaches/Apktool) ⭐ 27,412 | 🐛 78 | 🌐 Java | 📅 2026-11-23 – really useful for compilation/decompilation (uses smali)
+3. [Radare2](https://github.com/radare/radare2) ⭐ 25,533 | 🐛 805 | 🌐 C | 📅 2026-11-28
+4. [MVT (Mobile Verification Toolkit)](https://github.com/mvt-project/mvt) ⭐ 16,238 | 🐛 62 | 🌐 Python | 📅 2026-11-25 - a collection of utilities to simplify and automate the process of gathering forensic traces helpful to identify a potential compromise of Android and iOS devices
+5. [Bytecode viewer](https://github.com/Konloch/bytecode-viewer) ⭐ 15,727 | 🐛 103 | 🌐 Java | 📅 2026-10-30
+6. [JD-GUI](https://github.com/java-decompiler/jd-gui) ⭐ 15,236 | 🐛 248 | 🌐 Java | 📅 2024-07-08 - Java decompiler
 7. [Dex2Jar](https://github.com/pxb1988/dex2jar) ⭐ 13,156 | 🐛 378 | 🌐 Java | 📅 2024-07-21 - dex to jar converter
 8. [Smali/Baksmali](https://github.com/JesusFreke/smali) ⚠️ Archived – apk decompilation
-9. [PhoneSploit-Pro](https://github.com/AzeemIdrisi/PhoneSploit-Pro) ⭐ 6,511 | 🐛 1 | 🌐 Python | 📅 2026-10-19 - An all-in-one hacking tool to remotely exploit Android devices using ADB and Metasploit Framework to get a Meterpreter session.
-10. [Androguard](https://github.com/androguard/androguard) ⭐ 6,465 | 🐛 5 | 🌐 Python | 📅 2026-10-25 – powerful, integrates well with other tools
-11. [apk-mitm](https://github.com/shroudedcode/apk-mitm) ⭐ 5,154 | 🐛 87 | 🌐 TypeScript | 📅 2024-07-24 - A CLI application that prepares Android APK files for HTTPS inspection
+9. [PhoneSploit-Pro](https://github.com/AzeemIdrisi/PhoneSploit-Pro) ⭐ 6,514 | 🐛 1 | 🌐 Python | 📅 2026-10-19 - An all-in-one hacking tool to remotely exploit Android devices using ADB and Metasploit Framework to get a Meterpreter session.
+10. [Androguard](https://github.com/androguard/androguard) ⭐ 6,466 | 🐛 5 | 🌐 Python | 📅 2026-10-25 – powerful, integrates well with other tools
+11. [apk-mitm](https://github.com/shroudedcode/apk-mitm) ⭐ 5,152 | 🐛 87 | 🌐 TypeScript | 📅 2024-07-24 - A CLI application that prepares Android APK files for HTTPS inspection
 12. [Simplify Android deobfuscator](https://github.com/CalebFenton/simplify) ⭐ 4,685 | 🐛 33 | 🌐 Kotlin | 📅 2026-11-08
-13. [FernFlower](https://github.com/fesh0r/fernflower) ⭐ 4,455 | 🐛 0 | 🌐 Java | 📅 2026-11-28 - Java decompiler
+13. [FernFlower](https://github.com/fesh0r/fernflower) ⭐ 4,456 | 🐛 0 | 🌐 Java | 📅 2026-11-28 - Java decompiler
 14. [APKLab](https://github.com/APKLab/APKLab) ⭐ 4,081 | 🐛 24 | 🌐 TypeScript | 📅 2026-07-16 - plugin for VS Code to analyze APKs
 15. [Enjarify](https://github.com/google/enjarify) ⚠️ Archived - dex to jar converter from Google
 16. [Krakatau](https://github.com/Storyyeller/Krakatau) ⭐ 2,265 | 🐛 26 | 🌐 Rust | 📅 2026-10-29 - Java decompiler
@@ -226,16 +227,16 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 
 ### Misc Tools
 
-1. [mitmproxy](https://github.com/mitmproxy/mitmproxy) ⭐ 47,241 | 🐛 571 | 🌐 Python | 📅 2026-11-23
+1. [mitmproxy](https://github.com/mitmproxy/mitmproxy) ⭐ 47,252 | 🐛 572 | 🌐 Python | 📅 2026-11-23
 2. [AppMon](https://github.com/dpnishant/appmon) ⚠️ Archived- AppMon is an automated framework for monitoring and tampering with system API calls of native macOS, iOS, and Android apps. It is based on Frida.
 3. [Android Vulnerability Test Suite](https://github.com/AndroidVTS/android-vts) ⭐ 1,038 | 🐛 24 | 🌐 Java | 📅 2019-08-02 - android-vts scans a device for set of vulnerabilities
-4. [sundaysec/Android-Exploits](https://github.com/sundaysec/Android-Exploits) ⭐ 1,037 | 🐛 5 | 🌐 HTML | 📅 2019-10-08 - A collection of android Exploits and Hacks
+4. [sundaysec/Android-Exploits](https://github.com/sundaysec/Android-Exploits) ⭐ 1,038 | 🐛 5 | 🌐 HTML | 📅 2019-10-08 - A collection of android Exploits and Hacks
 5. [Internal Blue](https://github.com/seemoo-lab/internalblue) ⭐ 794 | 🐛 21 | 🌐 Python | 📅 2024-08-21 - Bluetooth experimentation framework based on the Reverse Engineering of Broadcom Bluetooth Controllers
 6. [ARMv7 payload that provides arbitrary code execution on MediaTek bootloaders](https://github.com/R0rt1z2/kaeru) ⭐ 366 | 🐛 27 | 🌐 C | 📅 2026-11-25
 7. [Firmware Extractor](https://github.com/AndroidDumps/Firmware_extractor) ⭐ 363 | 🐛 6 | 🌐 Python | 📅 2026-08-22 - Extract given archive to images
 8. [adb autocomplete](https://github.com/mbrubeck/android-completion) ⭐ 263 | 🐛 5 | 🌐 Shell | 📅 2025-11-22
 9. [Android Mobile Device Hardening](https://github.com/SecTheTech/AMDH) ⭐ 224 | 🐛 0 | 🌐 Python | 📅 2023-02-26 - AMDH scans and hardens the device's settings and lists harmful installed Apps based on permissions.
-10. [Spectre](https://github.com/thomasbuilds/Spectre) ⭐ 218 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28 - Radio frequency scanner with recon and offensive capabilities. Monitors cellular, Wi-Fi, Bluetooth LE, and GNSS on-device, with a BLE GATT inspector, iBeacon broadcaster, and local-network discovery.
+10. [Spectre](https://github.com/thomasbuilds/Spectre) ⭐ 219 | 🐛 7 | 🌐 Kotlin | 📅 2026-11-28 - Radio frequency scanner with recon and offensive capabilities. Monitors cellular, Wi-Fi, Bluetooth LE, and GNSS on-device, with a BLE GATT inspector, iBeacon broadcaster, and local-network discovery.
 11. [WPAForge](https://github.com/wlmosv-png/wpaforge) ⭐ 198 | 🐛 0 | 🌐 Java | 📅 2026-11-25 - Wi-Fi audit tool for rooted Android that builds candidates from the target SSID and hints and verifies each one against a real association; includes WPS PIN and split-halving attacks, LAN recon and offline `.cap`/`.hc22000` checks.
 12. [DroidGround](https://github.com/SECFORCE/droidground) ⭐ 123 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-25 - A flexible playground for Android CTF challenges
 13. [NullKia](https://github.com/bad-antics/nullkia) ⭐ 71 | 🐛 7 | 🌐 Go | 📅 2026-04-17 - Comprehensive mobile security framework supporting 18 manufacturers with baseband exploitation, cellular security, TEE/TrustZone research, and BootROM extraction tools.
@@ -249,6 +250,8 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 21. ~~[Opcodes table for quick reference](http://ww38.xchg.info/corkami/opcodes_tables.pdf)~~
 22. ~~[APK-Downloader](http://codekiem.com/2012/02/24/apk-downloader/)~~ - seems dead now
 23. ~~[Dalvik opcodes](http://pallergabor.uw.hu/androidblog/dalvik_opcodes.html)~~
+24. [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Open-source autonomous on-device Android debloater and 24/7 OEM spyware/telemetry shield (`Background Jail`) using a local Wireless ADB bridge without PC or Root.
+25. [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Open-source serverless, zero-storage RAM-only (`4 KB mlock`) ephemeral P2P messenger for Android over the BitTorrent Mainline DHT (`BEP-44`) with a built-in C++ OpenGL RAM keyboard, 20s message ash burn, 60s room coordinate teleportation, and 0.1ms accelerometer snatch-wipe.
 
 ### Vulnerable Applications for practice
 
@@ -276,8 +279,8 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 
 ### Others
 
-1. [OWASP Mobile Security Testing Guide Manual](https://github.com/OWASP/owasp-mstg) ⭐ 13,380 | 🐛 260 | 🌐 Python | 📅 2026-11-24
-2. [Mobile App Pentest Cheat Sheet](https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet) ⭐ 5,326 | 🐛 17 | 📅 2024-02-08
+1. [OWASP Mobile Security Testing Guide Manual](https://github.com/OWASP/owasp-mstg) ⭐ 13,379 | 🐛 260 | 🌐 Python | 📅 2026-11-24
+2. [Mobile App Pentest Cheat Sheet](https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet) ⭐ 5,328 | 🐛 17 | 📅 2024-02-08
 3. [doridori/Android-Security-Reference](https://github.com/doridori/Android-Security-Reference) ⭐ 999 | 🐛 5 | 📅 2025-03-24
 4. [android app security checklist](https://github.com/b-mueller/android_app_security_checklist) ⭐ 894 | 🐛 6 | 📅 2022-08-27
 5. [Android Reverse Engineering 101 by Daniele Altomare (Web Archive link)](https://web.archive.org/web/20180721134044/http://www.fasteque.com:80/android-reverse-engineering-101-part-1/)
@@ -297,7 +300,7 @@ If you find this project useful, please consider [supporting it](./sponsors.md).
 
 ### Malware
 
-1. [Android Malware GitHub repo](https://github.com/ashishb/android-malware) ⭐ 1,235 | 🐛 0 | 🌐 Shell | 📅 2025-12-31
+1. [Android Malware GitHub repo](https://github.com/ashishb/android-malware) ⭐ 1,236 | 🐛 0 | 🌐 Shell | 📅 2025-12-31
 2. [androguard - Database Android Malware wiki](https://code.google.com/p/androguard/wiki/DatabaseAndroidMalwares)
 3. [Android Malware Genome Project](http://www.malgenomeproject.org/) - contains 1260 malware samples categorized into 49 different malware families, free for research purposes.
 4. [Contagio Mobile Malware Mini Dump](http://contagiominidump.blogspot.com)
@@ -339,4 +342,4 @@ This repository has been cited in [10+ papers](https://scholar.google.com/schola
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

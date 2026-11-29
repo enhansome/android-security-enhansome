@@ -17,11 +17,11 @@
                 "id": 1209966933,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T09:29:55Z",
-                "open_issues": 1095,
+                "last_commit": "2026-11-29T03:05:33Z",
+                "open_issues": 1119,
                 "owner": "morluto",
                 "repo": "rea",
-                "stars": 481528,
+                "stars": 482619,
                 "topics": [
                   "agent-skills",
                   "ai",
@@ -91,11 +91,11 @@
                 "id": 71729669,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:58:58Z",
+                "last_commit": "2026-11-28T21:13:57Z",
                 "open_issues": 168,
                 "owner": "detekt",
                 "repo": "detekt",
-                "stars": 7126,
+                "stars": 7125,
                 "topics": [
                   "analysis",
                   "code-quality",
@@ -127,7 +127,7 @@
                 "open_issues": 29,
                 "owner": "dwisiswant0",
                 "repo": "apkleaks",
-                "stars": 6406,
+                "stars": 6408,
                 "topics": [
                   "android-security",
                   "apk",
@@ -717,7 +717,7 @@
                 "open_issues": 7,
                 "owner": "MobSF",
                 "repo": "Mobile-Security-Framework-MobSF",
-                "stars": 22371,
+                "stars": 22380,
                 "topics": [
                   "android-security",
                   "api-testing",
@@ -758,7 +758,7 @@
                 "open_issues": 9,
                 "owner": "ReversecLabs",
                 "repo": "drozer",
-                "stars": 4657,
+                "stars": 4658,
                 "topics": [
                   "android",
                   "drozer",
@@ -815,7 +815,7 @@
                 "open_issues": 56,
                 "owner": "ac-pm",
                 "repo": "Inspeckage",
-                "stars": 2987,
+                "stars": 2986,
                 "topics": [
                   "android-application",
                   "dynamic-analysis",
@@ -1142,7 +1142,7 @@
                 "open_issues": 7,
                 "owner": "Areizen",
                 "repo": "Android-Malware-Sandbox",
-                "stars": 310,
+                "stars": 309,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:46.950Z"
@@ -1304,14 +1304,15 @@
                 "id": 1359013390,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2026-11-28T05:28:03Z",
+                "last_commit": "2026-11-29T01:16:35Z",
                 "open_issues": 0,
                 "owner": "K4N3CO",
                 "repo": "Lab-RATS",
-                "stars": 127,
+                "stars": 132,
                 "topics": [
                   "2026",
                   "android",
+                  "android-pentesting",
                   "android-security",
                   "c2-framework",
                   "jdk21",
@@ -1650,10 +1651,10 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T22:02:06Z",
-                "open_issues": 473,
+                "open_issues": 474,
                 "owner": "skylot",
                 "repo": "jadx",
-                "stars": 52072,
+                "stars": 52091,
                 "topics": [
                   "android",
                   "decompiler",
@@ -1679,7 +1680,7 @@
                 "open_issues": 78,
                 "owner": "iBotPeaches",
                 "repo": "Apktool",
-                "stars": 27400,
+                "stars": 27412,
                 "topics": [
                   "9patch",
                   "android",
@@ -1703,11 +1704,11 @@
                 "id": 4869294,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T03:56:55Z",
-                "open_issues": 798,
+                "last_commit": "2026-11-28T16:03:54Z",
+                "open_issues": 805,
                 "owner": "radareorg",
                 "repo": "radare2",
-                "stars": 25524,
+                "stars": 25533,
                 "topics": [
                   "binary-analysis",
                   "c",
@@ -1739,7 +1740,7 @@
                 "open_issues": 62,
                 "owner": "mvt-project",
                 "repo": "mvt",
-                "stars": 16232,
+                "stars": 16238,
                 "topics": [
                   "android",
                   "forensics",
@@ -1767,7 +1768,7 @@
                 "open_issues": 103,
                 "owner": "Konloch",
                 "repo": "bytecode-viewer",
-                "stars": 15729,
+                "stars": 15727,
                 "topics": [
                   "android",
                   "apk",
@@ -1809,7 +1810,7 @@
                 "open_issues": 248,
                 "owner": "java-decompiler",
                 "repo": "jd-gui",
-                "stars": 15235,
+                "stars": 15236,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:46.950Z"
@@ -1872,7 +1873,7 @@
                 "open_issues": 1,
                 "owner": "AzeemIdrisi",
                 "repo": "PhoneSploit-Pro",
-                "stars": 6511,
+                "stars": 6514,
                 "topics": [
                   "adb",
                   "android",
@@ -1914,7 +1915,7 @@
                 "open_issues": 5,
                 "owner": "androguard",
                 "repo": "androguard",
-                "stars": 6465,
+                "stars": 6466,
                 "topics": [
                   "android",
                   "dalvik",
@@ -1942,7 +1943,7 @@
                 "open_issues": 87,
                 "owner": "niklashigi",
                 "repo": "apk-mitm",
-                "stars": 5154,
+                "stars": 5152,
                 "topics": [
                   "android",
                   "apk",
@@ -2005,11 +2006,11 @@
                 "id": 24747351,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T01:54:07Z",
+                "last_commit": "2026-11-28T18:27:32Z",
                 "open_issues": 0,
                 "owner": "JetBrains",
                 "repo": "fernflower",
-                "stars": 4455,
+                "stars": 4456,
                 "topics": [
                   "decompiler",
                   "java",
@@ -2875,10 +2876,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-23T11:00:13Z",
-                "open_issues": 571,
+                "open_issues": 572,
                 "owner": "mitmproxy",
                 "repo": "mitmproxy",
-                "stars": 47241,
+                "stars": 47252,
                 "topics": [
                   "debugging",
                   "http",
@@ -2963,7 +2964,7 @@
                 "open_issues": 5,
                 "owner": "sundaysec",
                 "repo": "Android-Exploits",
-                "stars": 1037,
+                "stars": 1038,
                 "topics": [
                   "android",
                   "android-architecture",
@@ -3119,7 +3120,7 @@
                 "open_issues": 7,
                 "owner": "thomasbuilds",
                 "repo": "Spectre",
-                "stars": 218,
+                "stars": 219,
                 "topics": [
                   "android",
                   "app",
@@ -3655,7 +3656,7 @@
                 "open_issues": 260,
                 "owner": "OWASP",
                 "repo": "mastg",
-                "stars": 13380,
+                "stars": 13379,
                 "topics": [
                   "android",
                   "android-application",
@@ -3696,7 +3697,7 @@
                 "open_issues": 17,
                 "owner": "tanprathan",
                 "repo": "MobileApp-Pentest-Cheatsheet",
-                "stars": 5326,
+                "stars": 5328,
                 "topics": [
                   "android-application",
                   "dynamic-analysis",
@@ -3785,7 +3786,7 @@
                 "open_issues": 0,
                 "owner": "ashishb",
                 "repo": "android-malware",
-                "stars": 1235,
+                "stars": 1236,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:46.950Z"
@@ -3842,7 +3843,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T09:29:55.411Z",
+    "last_updated": "2026-11-29T09:31:15.680Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of android security related resources",
@@ -3850,8 +3851,8 @@
       "id": 22117770,
       "language": "Makefile",
       "license": "Apache-2.0",
-      "last_commit": "2026-11-24T23:02:31Z",
-      "open_issues": 2,
+      "last_commit": "2026-11-29T06:57:51Z",
+      "open_issues": 1,
       "owner": "ashishb",
       "repo": "android-security-awesome",
       "stars": 9866,
@@ -3863,7 +3864,7 @@
         "security"
       ]
     },
-    "original_repository_sha": "027038e99e340268ae176aa8a7b4e29ecae4c5f4",
+    "original_repository_sha": "3de0beaa6c0f69afb9d85d310ea76fef7fef7c56",
     "enhanced_repository": "enhansome/android-security-enhansome",
     "enhanced_repository_description": null,
     "title": "android-security-awesome with stars"
